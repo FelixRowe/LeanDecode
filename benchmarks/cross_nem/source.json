@@ -1,0 +1,53 @@
+{
+  "repo": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+  "revision": "77df655d5e9f8362164ed14dd8b48f8bce657498",
+  "tensors": {
+    "norm.bin": {
+      "key": "backbone.layers.7.norm.weight",
+      "shard": "model-00015-of-00225.safetensors",
+      "offset": 1657010760,
+      "bytes": 16384,
+      "sha256": "131d87b6f943e7480f97055d18ca49b376e43da7e1f3ace64ab749e66178bc81",
+      "dtype": "BF16",
+      "shape": [
+        8192
+      ]
+    },
+    "k.bin": {
+      "key": "backbone.layers.7.mixer.k_proj.weight",
+      "shard": "model-00015-of-00225.safetensors",
+      "offset": 1380186696,
+      "bytes": 2097152,
+      "sha256": "376ab8ba3d59f7bea3b3671586406367a9ccb4dbf32d270f6468ea376b555601",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        8192
+      ]
+    },
+    "v.bin": {
+      "key": "backbone.layers.7.mixer.v_proj.weight",
+      "shard": "model-00015-of-00225.safetensors",
+      "offset": 1652816456,
+      "bytes": 2097152,
+      "sha256": "0942731c51865d8f4f5cdbba7ae68ae94fef6db091df7c41e741594a73a9d287",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        8192
+      ]
+    },
+    "w.bin": {
+      "key": "backbone.layers.7.mixer.q_proj.weight",
+      "shard": "model-00015-of-00225.safetensors",
+      "offset": 1518598728,
+      "bytes": 67108864,
+      "sha256": "2342948160566215a3070e39113d746da480f19fa72aeb9b3dadfbccaa119b81",
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        8192
+      ]
+    }
+  }
+}

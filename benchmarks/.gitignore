@@ -1,0 +1,8 @@
+# Local input preparation. Keep the captured GPU and extra-layer hashes tracked.
+/cross_*/inputs.sha256
+/cross_*/meta.json
+/cross_*/pre.json
+/cross_*/more/meta.json
+/cross_*/**/*.bin
+/cross_*/**/*.partial
+/cross_*/**/*.tmp

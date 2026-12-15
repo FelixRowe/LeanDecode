@@ -1,0 +1,73 @@
+{
+  "context": {
+    "date": "2026-12-15T08:19:54+00:00",
+    "num_cpus": 64,
+    "mhz_per_cpu": 3900,
+    "cpu_scaling_enabled": true,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 1048576,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 23068672,
+        "num_sharing": 32
+      }
+    ],
+    "library_build_type": "release"
+  },
+  "benchmarks": [
+    {
+      "name": "Expert/Copy/manual_time",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "Expert/Copy/manual_time",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 3,
+      "real_time": 5.802666613211234,
+      "cpu_time": 14.492666666680401,
+      "time_unit": "us",
+      "bytes_per_second": 1075539991.5257564,
+      "device_bytes": 6241.0,
+      "h2d_bytes": 6241.0
+    },
+    {
+      "name": "Expert/PackOrCopy/manual_time",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "Expert/PackOrCopy/manual_time",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 3,
+      "real_time": 16.64000004529953,
+      "cpu_time": 23.950666666661125,
+      "time_unit": "us",
+      "bytes_per_second": 375060095.1328097,
+      "device_bytes": 12198.0,
+      "h2d_bytes": 5957.0,
+      "pack_ms": 0.039617,
+      "label": "packed"
+    }
+  ]
+}

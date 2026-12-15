@@ -1,0 +1,78 @@
+{
+  "repo": "deepseek-ai/DeepSeek-V4-Pro",
+  "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+  "tensors": {
+    "w1.scale.bin": {
+      "key": "layers.1.attn.wq_b.scale",
+      "shard": "model-00003-of-00064.safetensors",
+      "offset": 32464072,
+      "bytes": 384,
+      "sha256": "30f53e9f89067ad40e337fae8ff99741af17374269b4a7e5b72ba2719b5b757a",
+      "dtype": "F8_E8M0",
+      "shape": [
+        32,
+        12
+      ]
+    },
+    "w1.fp8.bin": {
+      "key": "layers.1.attn.wq_b.weight",
+      "shard": "model-00003-of-00064.safetensors",
+      "offset": 1024427144,
+      "bytes": 6291456,
+      "sha256": "6328e9d8ff6303cb60570fc9de767cbf7aaa4303dc3cc2c528ab3c177a6b1a85",
+      "dtype": "F8_E4M3",
+      "shape": [
+        4096,
+        1536
+      ]
+    },
+    "w31.scale.bin": {
+      "key": "layers.31.attn.wq_b.scale",
+      "shard": "model-00033-of-00064.safetensors",
+      "offset": 26262456,
+      "bytes": 384,
+      "sha256": "13c8254f7f0b470e07f19d7cd8d81c09e349a42d921018ac26c3a2f617831e53",
+      "dtype": "F8_E8M0",
+      "shape": [
+        32,
+        12
+      ]
+    },
+    "w31.fp8.bin": {
+      "key": "layers.31.attn.wq_b.weight",
+      "shard": "model-00033-of-00064.safetensors",
+      "offset": 1018225528,
+      "bytes": 6291456,
+      "sha256": "6051bf2fbf8967abe64df4d7aa5219b023cd9e10129ab82ecec50087ada5b6cc",
+      "dtype": "F8_E4M3",
+      "shape": [
+        4096,
+        1536
+      ]
+    },
+    "w59.scale.bin": {
+      "key": "layers.59.attn.wq_b.scale",
+      "shard": "model-00061-of-00064.safetensors",
+      "offset": 26262456,
+      "bytes": 384,
+      "sha256": "af7c8301c3123d67681c96cc2d46caf9c83f01c3950d1f39b642ecf0ca8c39ae",
+      "dtype": "F8_E8M0",
+      "shape": [
+        32,
+        12
+      ]
+    },
+    "w59.fp8.bin": {
+      "key": "layers.59.attn.wq_b.weight",
+      "shard": "model-00061-of-00064.safetensors",
+      "offset": 1018225528,
+      "bytes": 6291456,
+      "sha256": "4cbc66c4b2f58a8a8f84ae6f0c1a22bccfc769aeed0b1219d22c90d16e4d0a2a",
+      "dtype": "F8_E4M3",
+      "shape": [
+        4096,
+        1536
+      ]
+    }
+  }
+}

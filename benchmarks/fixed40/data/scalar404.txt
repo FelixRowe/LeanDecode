@@ -1,0 +1,15 @@
+v0
+scalar copy matches official scalar output exactly
+index=430 scalar=-95 simd=-96 scalar_scaled=-95.499965823 simd_scaled=-95.500129391
+different_int8=1 normalized_L1=9.781094269e-04 diagnostic_L1_after_replacing_differing_codes=1.222668027e-06
+5ea4f8cbfce2f9ab5c06968fd9cfa874633e1eae59f0e1581341965b2cc6fdad  probe.out
+v1
+scalar copy matches official scalar output exactly
+index=430 scalar=-95 simd=-96 scalar_scaled=-95.499965823 simd_scaled=-95.500129391
+different_int8=1 normalized_L1=9.781094269e-04 diagnostic_L1_after_replacing_differing_codes=1.222668027e-06
+5ea4f8cbfce2f9ab5c06968fd9cfa874633e1eae59f0e1581341965b2cc6fdad  probe.out
+v2
+scalar copy matches official scalar output exactly
+index=430 scalar=-95 simd=-96 scalar_scaled=-95.499965823 simd_scaled=-95.500129391
+different_int8=1 normalized_L1=9.781094269e-04 diagnostic_L1_after_replacing_differing_codes=1.222668027e-06
+5ea4f8cbfce2f9ab5c06968fd9cfa874633e1eae59f0e1581341965b2cc6fdad  probe.out

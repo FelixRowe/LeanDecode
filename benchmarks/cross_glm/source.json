@@ -1,0 +1,120 @@
+{
+  "repo": "zai-org/GLM-4.5",
+  "revision": "cbb2c7cfb52fa128a9660cb1a7a78e017899e115",
+  "config": {
+    "head_dim": 128,
+    "hidden_size": 5120,
+    "num_attention_heads": 96,
+    "num_key_value_heads": 8,
+    "partial_rotary_factor": 0.5,
+    "use_qk_norm": true,
+    "attention_bias": true,
+    "rope_scaling": null,
+    "rms_norm_eps": 1e-05,
+    "rope_theta": 1000000
+  },
+  "tensors": {
+    "w.bin": {
+      "key": "model.layers.7.self_attn.q_proj.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7734996192,
+      "bytes": 41943040,
+      "sha256": "93aa3af3492e45a131a8c7807ecc7156db61581b6ae139f3adb3e2b1e854c6f9",
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        5120
+      ]
+    },
+    "k.bin": {
+      "key": "model.layers.7.self_attn.k_proj.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7598656480,
+      "bytes": 1310720,
+      "sha256": "cc02528ced4ae3f066ed56a7200f093d6f1af4903fd629c740d21f3d38c38acb",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        5120
+      ]
+    },
+    "v.bin": {
+      "key": "model.layers.7.self_attn.v_proj.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7860827360,
+      "bytes": 1310720,
+      "sha256": "de66b638513b2c4084725aae4a104b29bbf6926d8c7d833d3e4a8dbe3c661e38",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        5120
+      ]
+    },
+    "input_norm.bin": {
+      "key": "model.layers.7.input_layernorm.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 62176,
+      "bytes": 10240,
+      "sha256": "5cd7d39bb9b74b47877d510cecf4d4c4ebfafe2ecadd8bb91f03b740be2c6ada",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ]
+    },
+    "qn.bin": {
+      "key": "model.layers.7.self_attn.q_norm.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7734971360,
+      "bytes": 256,
+      "sha256": "bae5acb2dda18eafedf15bc238eeaf3f95155ee79bec6f4cbcf69cc208a9bddc",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    },
+    "kn.bin": {
+      "key": "model.layers.7.self_attn.k_norm.weight",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7598654176,
+      "bytes": 256,
+      "sha256": "3b293cacd204db0b3f8ef495661b902e2c5de29d731ec8f86219c0e4659bb19d",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    },
+    "qb.bin": {
+      "key": "model.layers.7.self_attn.q_proj.bias",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7734971616,
+      "bytes": 8192,
+      "sha256": "b1fddbbd8529824445ad3989bcc0d57552feb7f8a795fc6b296a3e30247bb602",
+      "dtype": "BF16",
+      "shape": [
+        4096
+      ]
+    },
+    "kb.bin": {
+      "key": "model.layers.7.self_attn.k_proj.bias",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7598654432,
+      "bytes": 256,
+      "sha256": "2ce626b840a14a2a19471060cb739797d8765c911dbf8929c54fa5636e647330",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    },
+    "vb.bin": {
+      "key": "model.layers.7.self_attn.v_proj.bias",
+      "shard": "model-00008-of-00093.safetensors",
+      "offset": 7860825312,
+      "bytes": 256,
+      "sha256": "0387e54c9be8a0ff521134e56a3742c4f4d4c200750205d474122d459221d7ab",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    }
+  }
+}

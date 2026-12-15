@@ -1,0 +1,80 @@
+{
+  "repo": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "revision": "ac9c66cc9b46af7306746a9250f23d47083d689e",
+  "config": {
+    "rope_theta": 5000000,
+    "rms_norm_eps": 1e-06,
+    "max_position_embeddings": 262144
+  },
+  "tensors": {
+    "w.bin": {
+      "key": "model.layers.7.self_attn.q_proj.weight",
+      "shard": "model-00010-of-00118.safetensors",
+      "offset": 3922778616,
+      "bytes": 33554432,
+      "sha256": "8aba8f73c5eb68079d3d991710a71e0b1408c38d00924dacbb7a5245c0c31736",
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        4096
+      ]
+    },
+    "k.bin": {
+      "key": "model.layers.7.self_attn.k_proj.weight",
+      "shard": "model-00010-of-00118.safetensors",
+      "offset": 3851475192,
+      "bytes": 1048576,
+      "sha256": "bc9314342cae0afd5a91b7e75e9a2d3d561b74eda02d5959500a14671d89cc93",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        4096
+      ]
+    },
+    "v.bin": {
+      "key": "model.layers.7.self_attn.v_proj.weight",
+      "shard": "model-00010-of-00118.safetensors",
+      "offset": 3989887480,
+      "bytes": 1048576,
+      "sha256": "f65f025e6d0a6e4f96c270eee2fd2f25bc4fdf9d5f2f81231b6c63d9eefdcf95",
+      "dtype": "BF16",
+      "shape": [
+        128,
+        4096
+      ]
+    },
+    "norm.bin": {
+      "key": "model.layers.7.input_layernorm.weight",
+      "shard": "model-00011-of-00118.safetensors",
+      "offset": 38976,
+      "bytes": 8192,
+      "sha256": "8834f44f6f431154132d5fe0504f5b5381b860b3bb0402c14dea19b41449410c",
+      "dtype": "BF16",
+      "shape": [
+        4096
+      ]
+    },
+    "qn.bin": {
+      "key": "model.layers.7.self_attn.q_norm.weight",
+      "shard": "model-00010-of-00118.safetensors",
+      "offset": 3922778360,
+      "bytes": 256,
+      "sha256": "c89fad0fdd8fb3dfd7147cd6e9e8985071cd8910ff4b531dc5de49dc02e2b99e",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    },
+    "kn.bin": {
+      "key": "model.layers.7.self_attn.k_norm.weight",
+      "shard": "model-00010-of-00118.safetensors",
+      "offset": 3851474936,
+      "bytes": 256,
+      "sha256": "92bc8d24a70e54c85bbdc34e06690409fe2d33d0dbe6eacedbb0501aa973ff57",
+      "dtype": "BF16",
+      "shape": [
+        128
+      ]
+    }
+  }
+}

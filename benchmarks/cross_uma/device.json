@@ -1,0 +1,13 @@
+{
+  "name": "Intel(R) Iris(R) Xe Graphics",
+  "vendor": "Intel(R) Corporation",
+  "driver": "32.0.101.7088",
+  "version": "OpenCL 3.0 NEO ",
+  "host_unified_memory": 1,
+  "max_workgroup": 512,
+  "global_bytes": 15519637504,
+  "max_alloc_bytes": 4294959104,
+  "units": 96,
+  "python": "3.9.0 (tags/v3.9.0:9cf6752, Oct  5 2020, 15:34:40) [MSC v.1927 64 bit (AMD64)]",
+  "numpy": "2.0.2"
+}

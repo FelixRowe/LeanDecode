@@ -1,0 +1,161 @@
+{
+  "flags": "-std=c++17 -O3 -march=native -mprefer-vector-width=512 -ffp-contract=off",
+  "compiler": "g++ (tdm64-1) 10.3.0",
+  "compiled": true,
+  "qa_sha256": "fe5407676d3be6156744bc3461513e655838d53f560ddc9dd156de6978cf5778",
+  "baseline_sha256": "ac8a51ebc2920118aa0ff89e3c3688b5f926318b0e9285e99d4e0d8d0ddf110a",
+  "candidate_with_aliases_sha256": "e55a1a2244931d333a98ecb4d7be0bea05be5a6ba04c33fc1f287561ddf71201",
+  "exe_sha256": "cb9f04077044f08b16c05fe9af03c285542d2e1adabdff1386dd076213b7c353",
+  "weights_sha256": "350e47e7ea03e0c0f6d31b233618b68e72f3099b110632966fca5b3539423495",
+  "tests": {
+    "enabled": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "1"
+      },
+      "cases": 106,
+      "s2_float_pairs": 5202560,
+      "native_float_pairs": 1807200,
+      "scalar_int_checks": 10080,
+      "cross_path_checks": 5171200,
+      "output_guard_pairs": 6358,
+      "activation_pairs": 1903,
+      "mismatches": 0
+    },
+    "unset": {
+      "environment": {},
+      "cases": 106,
+      "s2_float_pairs": 5202560,
+      "native_float_pairs": 1807200,
+      "scalar_int_checks": 10080,
+      "cross_path_checks": 5171200,
+      "output_guard_pairs": 6358,
+      "activation_pairs": 1903,
+      "mismatches": 0
+    },
+    "zero": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "0",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 858880,
+      "native_float_pairs": 286560,
+      "scalar_int_checks": 10080,
+      "cross_path_checks": 834560,
+      "output_guard_pairs": 1254,
+      "activation_pairs": 308,
+      "mismatches": 0
+    },
+    "invalid": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "01",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 858880,
+      "native_float_pairs": 286560,
+      "scalar_int_checks": 10080,
+      "cross_path_checks": 834560,
+      "output_guard_pairs": 1254,
+      "activation_pairs": 308,
+      "mismatches": 0
+    },
+    "ymm": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "1",
+        "STRATA_CPU_YMM": "1",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 858880,
+      "native_float_pairs": 0,
+      "scalar_int_checks": 0,
+      "cross_path_checks": 604160,
+      "output_guard_pairs": 430,
+      "activation_pairs": 236,
+      "mismatches": 0
+    },
+    "sim_no_vbmi": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "1",
+        "QA_HIDE_VBMI": "1",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 858880,
+      "native_float_pairs": 286560,
+      "scalar_int_checks": 10080,
+      "cross_path_checks": 834560,
+      "output_guard_pairs": 1254,
+      "activation_pairs": 308,
+      "mismatches": 0
+    },
+    "sim_no_vnni": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "1",
+        "QA_HIDE_VNNI": "1",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 858880,
+      "native_float_pairs": 0,
+      "scalar_int_checks": 0,
+      "cross_path_checks": 604160,
+      "output_guard_pairs": 430,
+      "activation_pairs": 236,
+      "mismatches": 0
+    },
+    "oracle": {
+      "environment": {
+        "STRATA_Q2_FIXED40": "1",
+        "QA_ORACLE": "1",
+        "QA_QUICK": "1"
+      },
+      "cases": 18,
+      "s2_float_pairs": 622080,
+      "native_float_pairs": 0,
+      "scalar_int_checks": 0,
+      "cross_path_checks": 414720,
+      "output_guard_pairs": 54,
+      "activation_pairs": 162,
+      "mismatches": 0
+    }
+  },
+  "negative_control": {
+    "bad_source_sha256": "96039daee49562fcf661aec6e974e23a3505393977cd3eccd4fc521fab3269f6",
+    "results": {
+      "enabled": {
+        "exit": 1,
+        "stderr": "FAIL s2 split case=0 nt=1 t=0 r=2559 hex=bc59e458/7fc00000"
+      },
+      "unset": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "zero": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "invalid": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "ymm": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "sim_no_vbmi": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "sim_no_vnni": {
+        "exit": 0,
+        "stderr": ""
+      },
+      "oracle": {
+        "exit": 0,
+        "stderr": ""
+      }
+    }
+  }
+}

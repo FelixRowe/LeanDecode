@@ -1,0 +1,24 @@
+# Generated inputs, build products and local runs
+__pycache__/
+*.py[cod]
+*.bin
+*.gguf
+*.safetensors
+*.partial
+*.tmp
+*.exe
+*.o
+*.obj
+*.pdb
+*.dll
+*.log
+.env
+.env.*
+.venv/
+.ruff_cache/
+build/
+_cache/
+benchmarks/cross_gpu/new-run*/
+local-results/
+.DS_Store
+*.uma

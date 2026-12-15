@@ -1,0 +1,71 @@
+--- a/engine/src/kernels/cpu/expert.cpp
++++ b/engine/src/kernels/cpu/expert.cpp
+@@ -150,7 +150,55 @@
+     p = _mm512_mul_ps(dd, _mm512_maskz_loadu_ps(m16, a.scale + 2 * b0));
+ }
+ 
++// Opt-in experiment for the legacy Q2_0 S2 CPU path, not for native GGUF.
++inline bool q2_fixed40_enabled() {
++    static const bool enabled = [] {
++        const char* v = std::getenv("STRATA_Q2_FIXED40");
++        return v && std::strcmp(v, "1") == 0 && cpu_vbmi_ok() && cpu_vnni_ok();
++    }();
++    return enabled;
++}
++
++// Preserve the exact Strata 16-lane accumulation and correction order.
++// Move VBMI selection and fixed-width tail handling out of the 40-block dot.
++template<int NT>
++inline void q2_fixed40(const uint8_t* codes,const uint8_t* scales,const ActQ* const* a,float* out) {
++    __m512 acc[NT]={},corr[NT]={};
++    const auto dup=_mm512_setr_epi32(0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7);
++    const auto base=_mm512_setr_epi32(0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1);
++    const auto ctrl=_mm512_set1_epi64(0x0e0c0a0806040200LL);
++    for(int b=0;b<40;b+=8) {
++        auto s=_mm_loadu_si128((const __m128i*)(scales+b*2));
++        auto dd=_mm512_permutexvar_ps(dup,_mm512_castps256_ps512(_mm256_cvtph_ps(s)));
++        __m512 p[NT];
++        for(int t=0;t<NT;t++){
++            p[t]=_mm512_mul_ps(dd,_mm512_loadu_ps(a[t]->scale+2*b));
++            corr[t]=_mm512_fmadd_ps(dd,_mm512_loadu_ps(a[t]->hx+2*b),corr[t]);
++        }
++        #if defined(__GNUC__)
++        #pragma GCC unroll 8
++        #endif
++        for(int j=0;j<8;j++){
++            auto raw=_mm_loadu_si128((const __m128i*)(codes+16*(b+j)));
++            auto wc=_mm512_multishift_epi64_epi8(ctrl,_mm512_cvtepu16_epi64(raw));
++            auto w=_mm512_and_si512(wc,_mm512_set1_epi8(3));
++            auto idx=_mm512_add_epi32(base,_mm512_set1_epi32(2*j));
++            for(int t=0;t<NT;t++){
++                auto x=_mm512_load_si512(a[t]->q+64*(b+j));
++                auto v=_mm512_dpbusd_epi32(_mm512_setzero_si512(),w,x);
++                acc[t]=_mm512_fmadd_ps(_mm512_permutexvar_ps(idx,p[t]),_mm512_cvtepi32_ps(v),acc[t]);
++            }
++        }
++    }
++    for(int t=0;t<NT;t++)out[t]=_mm512_reduce_add_ps(acc[t])-_mm512_reduce_add_ps(corr[t]);
++}
+ inline float row_dot_z(const uint8_t* codes, const uint8_t* scales, const ActQ& a, int nblocks) {
++    if (nblocks == 40 && q2_fixed40_enabled()) {
++        const ActQ* args[] = {&a};
++        float f;
++        q2_fixed40<1>(codes, scales, args, &f);
++        return f;
++    }
+     __m512 acc = _mm512_setzero_ps(), corr = _mm512_setzero_ps();
+     const __m512i base = _mm512_setr_epi32(0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1);
+     for (int b0 = 0; b0 < nblocks; b0 += 8) {
+@@ -173,6 +221,12 @@
+ template<int NT>
+ inline void row_dot_multi_z(const uint8_t* codes, const uint8_t* scales, const ActQ* const* a, int nblocks,
+                             float* res) {
++    if constexpr (NT == 1 || NT == 2 || NT == 4) {
++        if (nblocks == 40 && q2_fixed40_enabled()) {
++            q2_fixed40<NT>(codes, scales, a, res);
++            return;
++        }
++    }
+     __m512 acc[NT], corr[NT];
+     for (int t = 0; t < NT; ++t) { acc[t] = _mm512_setzero_ps(); corr[t] = _mm512_setzero_ps(); }
+     const __m512i base = _mm512_setr_epi32(0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1);

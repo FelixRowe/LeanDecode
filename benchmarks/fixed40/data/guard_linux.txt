@@ -1,0 +1,6 @@
+fff1e7804a78b5b9408f3adc5e32d78cd1f9897cf5a29077a3e5da13bd252344  build/confirm/ref0.o
+fff1e7804a78b5b9408f3adc5e32d78cd1f9897cf5a29077a3e5da13bd252344  build/confirm/final0.o
+v0 object matches
+00ce993690e79abd46b09816585f37487a0411445c5a2d2ac7c28faf59998abd  build/confirm/ref2.o
+00ce993690e79abd46b09816585f37487a0411445c5a2d2ac7c28faf59998abd  build/confirm/final2.o
+v2 object matches

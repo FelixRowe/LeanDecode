@@ -1,0 +1,139 @@
+{
+  "repo": "deepseek-ai/DeepSeek-V4-Pro",
+  "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+  "config": {
+    "head_dim": 512,
+    "hidden_size": 7168,
+    "q_lora_rank": 1536,
+    "qk_rope_head_dim": 64,
+    "num_key_value_heads": 1,
+    "rms_norm_eps": 1e-06,
+    "compress_rope_theta": 160000,
+    "rope_scaling": {
+      "beta_fast": 32,
+      "beta_slow": 1,
+      "factor": 16,
+      "original_max_position_embeddings": 65536,
+      "type": "yarn"
+    },
+    "layer7_compression": 128
+  },
+  "tensors": {
+    "w.scale.bin": {
+      "key": "layers.7.attn.wq_b.scale",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 26260120,
+      "bytes": 384,
+      "sha256": "186117340287fe81b8e1d2482805ad0e4d57c0606bda088fbde765d71eefc212",
+      "dtype": "F8_E8M0",
+      "shape": [
+        32,
+        12
+      ]
+    },
+    "w.fp8.bin": {
+      "key": "layers.7.attn.wq_b.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 1018223192,
+      "bytes": 6291456,
+      "sha256": "2588b61f262d53a40d4de5a494cee36fbef2ba7fcbb68a2f7ed187ee8b36597b",
+      "dtype": "F8_E4M3",
+      "shape": [
+        4096,
+        1536
+      ]
+    },
+    "ni.bin": {
+      "key": "layers.7.attn_norm.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 20714264,
+      "bytes": 14336,
+      "sha256": "24a6a976414155c8f3a52e05f75d44676edcc7b5b9dddc08b18852000328bf48",
+      "dtype": "BF16",
+      "shape": [
+        7168
+      ]
+    },
+    "qn.bin": {
+      "key": "layers.7.attn.q_norm.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 20711192,
+      "bytes": 3072,
+      "sha256": "be84e45ebda26db4a35aa3104ff7b43479a967487b78e141615f74cdacf8789a",
+      "dtype": "BF16",
+      "shape": [
+        1536
+      ]
+    },
+    "qa.scale.bin": {
+      "key": "layers.7.attn.wq_a.scale",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 26259448,
+      "bytes": 672,
+      "sha256": "4cc0980751673abf02378cd02a37387bdcbab1e46816ebe33e65ebc74b21dec2",
+      "dtype": "F8_E8M0",
+      "shape": [
+        12,
+        56
+      ]
+    },
+    "qa.fp8.bin": {
+      "key": "layers.7.attn.wq_a.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 1007213144,
+      "bytes": 11010048,
+      "sha256": "386aad30a22bed141d3d694e6794293d21c25edbad8503e89eae2620a1a81506",
+      "dtype": "F8_E4M3",
+      "shape": [
+        1536,
+        7168
+      ]
+    },
+    "kvn.bin": {
+      "key": "layers.7.attn.kv_norm.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 20710168,
+      "bytes": 1024,
+      "sha256": "63e8195311c03bc82183356d811db00ec9f170d7daf25df1770e3e8c3a9aa2a7",
+      "dtype": "BF16",
+      "shape": [
+        512
+      ]
+    },
+    "kv.scale.bin": {
+      "key": "layers.7.attn.wkv.scale",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 26247960,
+      "bytes": 224,
+      "sha256": "646c315ef3651c6f5eff2e51fa00befb9c99a84bb5b0831fab8321afed5f1ad4",
+      "dtype": "F8_E8M0",
+      "shape": [
+        4,
+        56
+      ]
+    },
+    "kv.fp8.bin": {
+      "key": "layers.7.attn.wkv.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 818993752,
+      "bytes": 3670016,
+      "sha256": "3a036f044108bd3ccc3cb3702ece529442094f23ba0790329eb4b2ba31fb39a5",
+      "dtype": "F8_E4M3",
+      "shape": [
+        512,
+        7168
+      ]
+    },
+    "sink.bin": {
+      "key": "layers.7.attn.attn_sink",
+      "shard": "model-00009-of-00064.safetensors",
+      "offset": 259648,
+      "bytes": 32,
+      "sha256": "98b80bb95a21332e2cd7051cf2be3056c91129c4496aa1499bcba054cd2285a0",
+      "dtype": "F32",
+      "shape": [
+        8
+      ]
+    }
+  }
+}

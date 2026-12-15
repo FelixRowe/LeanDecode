@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 1201" width="1220" height="1201" role="img">
+<title>LeanDecode research tree</title>
+<desc>Four ideas organized by inference stage, implementation and measured speedup. The linked text tree gives every value.</desc>
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" fill="#486078" font-size="15" font-weight="700" text-anchor="start">IDEA</text>
+<text x="299" y="35" fill="#486078" font-size="15" font-weight="700" text-anchor="start">LLM STAGE</text>
+<text x="551" y="35" fill="#486078" font-size="15" font-weight="700" text-anchor="start">FRAMEWORK / BACKEND</text>
+<text x="783" y="35" fill="#486078" font-size="15" font-weight="700" text-anchor="start">IMPLEMENTATION</text>
+<text x="1190" y="35" fill="#486078" font-size="15" font-weight="700" text-anchor="end">SPEEDUP</text>
+<rect x="530" y="54" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="78" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="78" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Stream 7-bit vs FP8</text>
+<text x="1190" y="78" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.072–1.086×</text>
+<rect x="530" y="93" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="117" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="117" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Rank vs first-seen</text>
+<text x="1190" y="117" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.016–1.027×</text>
+<rect x="530" y="132" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="156" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="156" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Resident 7-bit vs FP8</text>
+<text x="1190" y="156" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.929–0.946×</text>
+<rect x="530" y="171" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="195" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">AVX-512</text>
+<text x="783" y="195" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">7-bit vs FP8</text>
+<text x="1190" y="195" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.635–0.789×</text>
+<rect x="282" y="111" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="136" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Query projection</text>
+<path d="M495 130 H510 M510 72 V189" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 72 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 111 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 150 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 189 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="220" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="244" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">TensorRT-LLM PR</text>
+<text x="783" y="244" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">V4-Pro-Base FP8</text>
+<text x="1190" y="244" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.064×</text>
+<rect x="530" y="259" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="283" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">TensorRT-LLM PR</text>
+<text x="783" y="283" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">V3 FP8</text>
+<text x="1190" y="283" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.065×</text>
+<rect x="530" y="298" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="322" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">TensorRT-LLM PR</text>
+<text x="783" y="322" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">V4-Pro FP4 fallback</text>
+<text x="1190" y="322" fill="#475569" font-size="18" font-weight="700" text-anchor="end">1.000×</text>
+<rect x="282" y="258" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="283" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">MoE expert transfer</text>
+<path d="M495 277 H510 M510 238 V316" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 238 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 277 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 316 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="14" y="172" width="233" height="44" rx="8" fill="#15354c"/>
+<text x="28" y="200" fill="#ffffff" font-size="17" font-weight="700" text-anchor="start">Rank frequent values</text>
+<path d="M247 194 H262 M262 130 V277" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 130 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 277 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="357" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="381" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="381" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Stream weights</text>
+<text x="1190" y="381" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.268–1.312×</text>
+<rect x="530" y="396" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="420" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="420" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Resident weights</text>
+<text x="1190" y="420" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.193–0.649×</text>
+<rect x="530" y="435" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="459" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">AVX-512</text>
+<text x="783" y="459" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Single CPU thread</text>
+<text x="1190" y="459" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.153–0.693×</text>
+<rect x="530" y="474" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="498" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">OpenCL</text>
+<text x="783" y="498" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Iris Xe shared RAM</text>
+<text x="1190" y="498" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.513–0.681×</text>
+<rect x="282" y="414" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="439" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Weight matmul</text>
+<path d="M495 433 H510 M510 375 V492" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 375 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 414 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 453 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 492 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="523" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="547" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="547" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Stream KV, 2K–128K</text>
+<text x="1190" y="547" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.040–1.324×</text>
+<rect x="530" y="562" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="586" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="586" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Resident KV</text>
+<text x="1190" y="586" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.351–0.738×</text>
+<rect x="530" y="601" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="625" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">AVX-512</text>
+<text x="783" y="625" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Single CPU thread</text>
+<text x="1190" y="625" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.336–0.710×</text>
+<rect x="530" y="640" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="664" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">OpenCL</text>
+<text x="783" y="664" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Iris Xe shared RAM</text>
+<text x="1190" y="664" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.203–0.530×</text>
+<rect x="282" y="580" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="605" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Dense decode</text>
+<path d="M495 599 H510 M510 541 V658" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 541 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 580 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 619 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 658 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="689" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="713" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA / cuBLAS</text>
+<text x="783" y="713" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Resident, 512–2K</text>
+<text x="1190" y="713" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.728–0.944×</text>
+<rect x="282" y="688" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="713" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Dense prefill</text>
+<path d="M495 707 H510 M510 707 V707" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 707 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="14" y="519" width="233" height="44" rx="8" fill="#15354c"/>
+<text x="28" y="547" fill="#ffffff" font-size="17" font-weight="700" text-anchor="start">Use 12-bit BF16 codes</text>
+<path d="M247 541 H262 M262 433 V707" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 433 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 599 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 707 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="748" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="772" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA</text>
+<text x="783" y="772" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">32 KiB vs FMA</text>
+<text x="1190" y="772" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.508–0.703×</text>
+<rect x="530" y="787" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="811" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">AVX-512</text>
+<text x="783" y="811" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">32 KiB vs FMA</text>
+<text x="1190" y="811" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.057–0.175×</text>
+<rect x="282" y="766" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="791" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Weight matmul</text>
+<path d="M495 785 H510 M510 766 V805" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 766 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 805 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="836" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="860" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA</text>
+<text x="783" y="860" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">32 KiB vs FMA</text>
+<text x="1190" y="860" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.527–0.670×</text>
+<rect x="530" y="875" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="899" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">AVX-512</text>
+<text x="783" y="899" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">32 KiB vs FMA</text>
+<text x="1190" y="899" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.058–0.169×</text>
+<rect x="282" y="854" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="879" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Dense decode</text>
+<path d="M495 873 H510 M510 854 V893" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 854 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 893 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="924" width="675" height="36" rx="8" fill="#f1f5f9"/>
+<text x="551" y="948" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">CUDA</text>
+<text x="783" y="948" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">32 KiB vs FMA</text>
+<text x="1190" y="948" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.532–0.586×</text>
+<rect x="282" y="923" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="948" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Dense prefill</text>
+<path d="M495 942 H510 M510 942 V942" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 942 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="14" y="832" width="233" height="44" rx="8" fill="#15354c"/>
+<text x="28" y="860" fill="#ffffff" font-size="17" font-weight="700" text-anchor="start">Look up BF16 products</text>
+<path d="M247 854 H262 M262 785 V942" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 785 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 873 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 942 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="530" y="983" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="1007" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Strata / Xeon</text>
+<text x="783" y="1007" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Fixed40, S1</text>
+<text x="1190" y="1007" fill="#007362" font-size="18" font-weight="700" text-anchor="end">2.340–2.357×</text>
+<rect x="530" y="1022" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="1046" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Strata / Xeon</text>
+<text x="783" y="1046" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Fixed40, mixed M0</text>
+<text x="1190" y="1046" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.962–1.970×</text>
+<rect x="530" y="1061" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="1085" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Strata / i7</text>
+<text x="783" y="1085" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Fixed40, S1</text>
+<text x="1190" y="1085" fill="#007362" font-size="18" font-weight="700" text-anchor="end">1.317–1.395×</text>
+<rect x="530" y="1100" width="675" height="36" rx="8" fill="#f2f7f6"/>
+<text x="551" y="1124" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Strata / i7</text>
+<text x="783" y="1124" fill="#182b42" font-size="17" font-weight="500" text-anchor="start">Layer 0, M1</text>
+<text x="1190" y="1124" fill="#a04422" font-size="18" font-weight="700" text-anchor="end">0.942×</text>
+<rect x="282" y="1040" width="213" height="38" rx="8" fill="#deebf3"/>
+<text x="299" y="1065" fill="#182b42" font-size="17" font-weight="600" text-anchor="start">Q2 CPU experts</text>
+<path d="M495 1059 H510 M510 1001 V1118" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 1001 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 1040 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 1079 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M510 1118 H530" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<rect x="14" y="1037" width="233" height="44" rx="8" fill="#15354c"/>
+<text x="28" y="1065" fill="#ffffff" font-size="17" font-weight="700" text-anchor="start">Specialize row loops</text>
+<path d="M247 1059 H262 M262 1059 V1059" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<path d="M262 1059 H282" stroke="#9babb9" fill="none" stroke-width="1.6"/>
+<text x="22" y="1179" fill="#486078" font-size="16" font-weight="500" text-anchor="start">Baseline time / candidate time     •     Above 1× is faster     •     Ranges span tested shapes or layers     •     Operator timings only</text>
+</g>
+</svg>

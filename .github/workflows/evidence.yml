@@ -1,0 +1,24 @@
+name: Verify evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate the archived data and the research tree
+        run: |
+          python3 tools/report.py --check
+          python3 tools/tree.py --check
+          python3 benchmarks/cross_cpu/verify.py
+          python3 benchmarks/cross_uma/verify.py
+          python3 -m unittest discover -s tests
+      - name: Check launch scripts
+        run: |
+          bash -n benchmarks/cross_gpu/reproduce.sh
+          bash -n benchmarks/fixed40/build.sh
+          bash -n benchmarks/fixed40/verify_guard.sh

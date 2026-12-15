@@ -1,0 +1,46 @@
+{
+  "repo": "deepseek-ai/DeepSeek-V4-Pro",
+  "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+  "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/resolve/b5968e9190ef611bbf34a7229255be88a0e937c1/",
+  "files": {
+    "v4.bin": {
+      "tensor": "layers.7.ffn.experts.0.w1.weight",
+      "shard": "model-00009-of-00064.safetensors",
+      "source_tensor": {
+        "dtype": "I8",
+        "shape": [
+          3072,
+          3584
+        ],
+        "data_offsets": [
+          1184687128,
+          1195697176
+        ]
+      },
+      "safetensors_header_sha256": "03ed819c9d2d351dcd2830e73911e6eb4db3b3b0f0fbafc185f8921061bc2604",
+      "tensor_start": 1184946776,
+      "bytes": 11010048,
+      "sha256": "d9a7d3555b3b22dfa7b3479b655ee1f83eb580b61014f3511c80dcbffba34603"
+    },
+    "v4.scale.bin": {
+      "tensor": "layers.7.ffn.experts.0.w1.scale",
+      "shard": "model-00009-of-00064.safetensors",
+      "source_tensor": {
+        "dtype": "F8_E8M0",
+        "shape": [
+          3072,
+          224
+        ],
+        "data_offsets": [
+          26006616,
+          26694744
+        ]
+      },
+      "safetensors_header_sha256": "03ed819c9d2d351dcd2830e73911e6eb4db3b3b0f0fbafc185f8921061bc2604",
+      "tensor_start": 26266264,
+      "bytes": 688128,
+      "sha256": "f83307083d5c566b4bfd154e47f63b4e9be374679a60aaf9fea0e555cb4d1e62"
+    }
+  },
+  "index_sha256": "a3a39b9ccb4e729851922fc9c770f5c5755e7b9d7e96cd02c23f0e12b5e25cb9"
+}
